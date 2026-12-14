@@ -7,8 +7,6 @@
   var status = document.getElementById("form-status");
   if (!form || !status || !window.fetch) return;
 
-  var KEY_PLACEHOLDER = "YOUR_WEB3FORMS_ACCESS_KEY";
-
   function say(text, isError) {
     status.textContent = text;
     status.classList.toggle("is-error", !!isError);
@@ -32,10 +30,6 @@
     event.preventDefault();
     if (!check()) {
       say("Please fill in your name, a valid email address and a message.", true);
-      return;
-    }
-    if (form.access_key.value === KEY_PLACEHOLDER) {
-      say("Our form isn't switched on yet. Please email info@memorylane.digital instead.", true);
       return;
     }
     var button = form.querySelector("button[type=submit]");
