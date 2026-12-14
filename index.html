@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>memorylane.digital | Private, on-device AI</title>
+  <meta name="description" content="memorylane.digital is a Brisbane company developing privacy-first artificial intelligence that runs on your own device, so your information stays with you.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://memorylane.digital/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="memorylane.digital | Private, on-device AI">
+  <meta property="og:description" content="Privacy-first artificial intelligence that runs on your own device. Brisbane, Australia.">
+  <meta property="og:url" content="https://memorylane.digital/">
+  <meta property="og:image" content="https://memorylane.digital/assets/logo-full.png">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/cabin-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="header-mark" href="#main" aria-label="memorylane.digital, back to top">
+        <img src="assets/mark-wide.png" alt="" width="426" height="145">
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#values">Values</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-logo">
+          <img src="assets/logo-full.png" width="930" height="154"
+               alt="memorylane.digital, City of Brisbane">
+        </div>
+        <h1 id="hero-title" class="hero-title">Artificial intelligence that works for you, on your own device.</h1>
+        <p class="hero-sub">We believe the most useful technology should also be the most private. Your information stays where it belongs: with you.</p>
+      </div>
+    </section>
+
+    <section id="mission" class="band" aria-labelledby="mission-title">
+      <div class="wrap grid">
+        <h2 id="mission-title" class="label">Mission</h2>
+        <div class="content">
+          <p class="statement">To make powerful AI that never asks you to give up your privacy.</p>
+          <p>We develop artificial intelligence that runs on the hardware you already own. When the thinking happens on your device, your notes, records and conversations don't need to travel to someone else's servers to be useful.</p>
+          <p>That matters most to people who are trusted with sensitive information every day. We build so they can use modern AI with confidence, and without compromise.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="band" aria-labelledby="values-title">
+      <div class="wrap grid">
+        <h2 id="values-title" class="label">Values</h2>
+        <dl class="content values">
+          <div class="value">
+            <dt>Private by design</dt>
+            <dd>Privacy is where we start, not a setting added later. Every decision begins with keeping your information yours.</dd>
+          </div>
+          <div class="value">
+            <dt>On your device</dt>
+            <dd>Intelligence should live on hardware you own and control. Local processing keeps sensitive work in your hands.</dd>
+          </div>
+          <div class="value">
+            <dt>Honest and clear</dt>
+            <dd>We explain plainly what our technology does and what it doesn't. No surprises, and no fine print about your data.</dd>
+          </div>
+          <div class="value">
+            <dt>Worthy of trust</dt>
+            <dd>We hold ourselves to the standards of the professionals who handle confidential information every day.</dd>
+          </div>
+          <div class="value">
+            <dt>Made in Brisbane</dt>
+            <dd>An independent Australian company, building with care for the people and communities who rely on what we make.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="band" aria-labelledby="contact-title">
+      <div class="wrap grid">
+        <h2 id="contact-title" class="label">Contact</h2>
+        <div class="content">
+          <p class="statement">We'd like to hear from you.</p>
+          <p>Questions about our work, ideas for partnering, or a conversation about privacy-first AI.</p>
+          <p class="email-line">
+            <a class="email-link" href="mailto:info@memorylane.digital">info@memorylane.digital</a>
+          </p>
+
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms access key: replace after creating the free account -->
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="New message from memorylane.digital">
+            <input type="hidden" name="from_name" value="memorylane.digital website">
+            <!-- Spam trap: people never see or tick this -->
+            <div class="trap" aria-hidden="true">
+              <label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required maxlength="5000"></textarea>
+            </div>
+            <div class="form-foot">
+              <button class="button" type="submit">Send message</button>
+              <p class="form-note">We only use your details to reply to you. This site sets no cookies and has no tracking.</p>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">memorylane<span class="red">.digital</span></p>
+      <p>&copy; <span id="year">2026</span> memorylane.digital Pty Ltd<br>Brisbane, Queensland, Australia</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
